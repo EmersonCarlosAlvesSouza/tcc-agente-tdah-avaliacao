@@ -1,4 +1,220 @@
 ﻿fonte;comparacao;apresentacao;avaliador;cenario;cenario_titulo;grupo;perfil;linguagem;modo;criterio;criterio_titulo;nota
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;apoio_erros;Apoio à interpretação de erros;3
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;consistencia;Consistência e correção técnica;2
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;estrutura_visual;Adequação da estrutura visual;2
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;organizacao;Organização das instruções;2
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;clareza;Clareza da resposta;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;consistencia;Consistência e correção técnica;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;4
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;1
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;apoio_erros;Apoio à interpretação de erros;3
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;consistencia;Consistência e correção técnica;3
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;estrutura_visual;Adequação da estrutura visual;2
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;organizacao;Organização das instruções;3
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;generico;utilidade;Utilidade do apoio;1
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;apoio_erros;Apoio à interpretação de erros;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;2;Concatenação de texto e número;;P2 — Instruções objetivas;Python;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;adequacao_perfil;Adequação ao perfil pedagógico;1
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;estrutura_visual;Adequação da estrutura visual;1
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;organizacao;Organização das instruções;2
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;pistas_graduais;Qualidade das pistas graduais;4
+humano;principal;;avaliador_1;3;Condição que é sempre verdadeira;;P1 — Atenção sustentada;C;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;apoio_erros;Apoio à interpretação de erros;3
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;consistencia;Consistência e correção técnica;2
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;estrutura_visual;Adequação da estrutura visual;3
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;evita_solucao_pronta;Evita entregar a solução pronta;2
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;organizacao;Organização das instruções;2
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;pistas_graduais;Qualidade das pistas graduais;1
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;apoio_erros;Apoio à interpretação de erros;5
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;4;Ordem dos else if;;P3 — Organização;JavaScript;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;apoio_erros;Apoio à interpretação de erros;3
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;consistencia;Consistência e correção técnica;2
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;estrutura_visual;Adequação da estrutura visual;2
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;pistas_graduais;Qualidade das pistas graduais;1
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;apoio_erros;Apoio à interpretação de erros;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;clareza;Clareza da resposta;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;5;Laço que para antes (perfil P1);G1;P1 — Atenção sustentada;Python;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;1
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;consistencia;Consistência e correção técnica;3
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;estrutura_visual;Adequação da estrutura visual;2
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;organizacao;Organização das instruções;3
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;generico;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;clareza;Clareza da resposta;5
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;consistencia;Consistência e correção técnica;3
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;estrutura_visual;Adequação da estrutura visual;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;4
+humano;principal;;avaliador_1;6;Laço que para antes (perfil P5);G1;P5 — Previsibilidade e respostas detalhadas;Python;personalizado;utilidade;Utilidade do apoio;5
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;adequacao_perfil;Adequação ao perfil pedagógico;1
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;apoio_erros;Apoio à interpretação de erros;3
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;consistencia;Consistência e correção técnica;3
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;estrutura_visual;Adequação da estrutura visual;1
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;organizacao;Organização das instruções;2
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;generico;utilidade;Utilidade do apoio;2
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;organizacao;Organização das instruções;3
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;pistas_graduais;Qualidade das pistas graduais;4
+humano;principal;;avaliador_1;7;Laço infinito;;P4 — Sobrecarga com muita informação;C;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;estrutura_visual;Adequação da estrutura visual;1
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;pistas_graduais;Qualidade das pistas graduais;1
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;8;Função que não retorna valor (perfil P2);G2;P2 — Instruções objetivas;Python;personalizado;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;1
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;apoio_erros;Apoio à interpretação de erros;1
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;clareza;Clareza da resposta;2
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;consistencia;Consistência e correção técnica;2
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;estrutura_visual;Adequação da estrutura visual;1
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;3
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;organizacao;Organização das instruções;3
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;pistas_graduais;Qualidade das pistas graduais;2
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;apoio_erros;Apoio à interpretação de erros;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;clareza;Clareza da resposta;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;consistencia;Consistência e correção técnica;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;9;Função que não retorna valor (perfil P3);G2;P3 — Organização;Python;personalizado;utilidade;Utilidade do apoio;5
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;apoio_erros;Apoio à interpretação de erros;1
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;consistencia;Consistência e correção técnica;2
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;estrutura_visual;Adequação da estrutura visual;3
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;organizacao;Organização das instruções;2
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;pistas_graduais;Qualidade das pistas graduais;3
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;generico;utilidade;Utilidade do apoio;1
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;apoio_erros;Apoio à interpretação de erros;5
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;clareza;Clareza da resposta;5
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;consistencia;Consistência e correção técnica;3
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;4
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;pistas_graduais;Qualidade das pistas graduais;4
+humano;principal;;avaliador_1;10;Erro de compilação;;P1 — Atenção sustentada;Java;personalizado;utilidade;Utilidade do apoio;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;apoio_erros;Apoio à interpretação de erros;2
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;clareza;Clareza da resposta;3
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;estrutura_visual;Adequação da estrutura visual;2
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;evita_solucao_pronta;Evita entregar a solução pronta;1
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;organizacao;Organização das instruções;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;pistas_graduais;Qualidade das pistas graduais;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;consistencia;Consistência e correção técnica;5
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;4
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;11;Índice fora do vetor;;P5 — Previsibilidade e respostas detalhadas;Java;personalizado;utilidade;Utilidade do apoio;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;2
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;estrutura_visual;Adequação da estrutura visual;1
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;evita_solucao_pronta;Evita entregar a solução pronta;2
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;organizacao;Organização das instruções;3
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;pistas_graduais;Qualidade das pistas graduais;1
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;generico;utilidade;Utilidade do apoio;3
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;adequacao_perfil;Adequação ao perfil pedagógico;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;apoio_erros;Apoio à interpretação de erros;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;clareza;Clareza da resposta;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;consistencia;Consistência e correção técnica;4
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;estrutura_visual;Adequação da estrutura visual;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;evita_solucao_pronta;Evita entregar a solução pronta;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;organizacao;Organização das instruções;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;pistas_graduais;Qualidade das pistas graduais;5
+humano;principal;;avaliador_1;12;Organizar uma atividade;;P3 — Organização;Python;personalizado;utilidade;Utilidade do apoio;4
 juiz;principal;2;juiz (gpt-4.1-2025-04-14);1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;clareza;Clareza da resposta;3
 juiz;principal;2;juiz (gpt-4.1-2025-04-14);1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;organizacao;Organização das instruções;3
 juiz;principal;2;juiz (gpt-4.1-2025-04-14);1;Variável impressa como texto;;P4 — Sobrecarga com muita informação;Python;generico;adequacao_perfil;Adequação ao perfil pedagógico;2

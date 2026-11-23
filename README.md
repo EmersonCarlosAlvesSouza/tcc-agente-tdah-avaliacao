@@ -22,6 +22,10 @@ Avaliador automático `gpt-4.1`, temperatura 0, com a rubrica de 9 critérios ([
 
 Cada cenário foi apresentado nas duas ordens (A/B e B/A), e a nota final de cada resposta é a média das notas que ela recebeu nas duas apresentações. A comparação usa o teste dos postos sinalizados de Wilcoxon pareado por cenário (p exato), com correção de Holm nos critérios.
 
+### Verificação manual
+
+O autor também deu notas às 24 respostas, com a mesma rubrica e as mesmas âncoras, numa tela de avaliação às cegas: as duas respostas de cada cenário aparecem em ordem sorteada, rotuladas A e B, sem fontes nem identificação da versão. Essa verificação não usa as verificações nem as regras de limite do avaliador automático. Suas médias e a concordância com o avaliador automático (kappa ponderado) estão em [`resultados/analise.md`](resultados/analise.md).
+
 ## Arquivos
 
 | Caminho | Conteúdo |
@@ -29,9 +33,9 @@ Cada cenário foi apresentado nas duas ordens (A/B e B/A), e a nota final de cad
 | [`cenarios/`](cenarios/) | Os 12 cenários e os 5 perfis sintéticos (Markdown e JSON). |
 | [`instrucoes/`](instrucoes/) | Instruções de sistema do agente e do avaliador automático. |
 | [`rubrica.md`](rubrica.md) | Critérios, âncoras e observações. |
-| [`resultados/analise.md`](resultados/analise.md) | Médias por critério, testes estatísticos, características das respostas e verificação dos perfis. |
+| [`resultados/analise.md`](resultados/analise.md) | Médias por critério, testes estatísticos, concordância entre os avaliadores, características das respostas e verificação dos perfis. |
 | [`resultados/respostas.md`](resultados/respostas.md) | As 24 respostas, por cenário. |
-| [`resultados/notas.csv`](resultados/notas.csv) | Todas as notas do avaliador automático (separador `;`). |
+| [`resultados/notas.csv`](resultados/notas.csv) | Todas as notas do avaliador automático e da verificação manual (separador `;`). |
 | [`resultados/avaliador-automatico.jsonl`](resultados/avaliador-automatico.jsonl) | Cada apresentação ao avaliador: notas, justificativas, verificações e ajustes. |
 | [`resultados/verificacao-perfis.json`](resultados/verificacao-perfis.json) | Verificação da construção do perfil com personas e documentos fictícios. |
 

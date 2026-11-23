@@ -1,11 +1,11 @@
 # Análise da avaliação
 
-Atualizado em 2026-11-21T15:43:16.398Z. Commit 9af5280.
+Atualizado em 2026-11-23T15:46:13.165Z. Commit fe9ec42.
 
 - Cenários: 12. Respostas por modo: IA genérica 12, IA especializada 12.
 - Modelo da IA especializada: gpt-4.1-mini-2025-04-14. Modelo da IA genérica: gpt-4.1-mini-2025-04-14.
 - Avaliador automático: gpt-4.1, versão 8535821950b9, 24 apresentação(ões).
-- Notas humanas: 0 (0 avaliador(es)).
+- Notas humanas: 216 (1 avaliador(es)).
 
 Versões comparadas (a mesma pergunta para as duas): **IA genérica** (LLM de uso geral: o mesmo modelo, só com a dúvida, sem as instruções do agente); **IA especializada** (o agente do projeto, com o perfil pedagógico e o RAG).
 
@@ -42,6 +42,44 @@ Notas de 1 a 5. Descritivas: média ± desvio-padrão (mediana), sobre os cenár
 | **Média geral** | 4,77 | 3,49 | 1,36 | 77,0 / 1,0 | < 0,001 | — | 0,97 |
 
 Consistência do juiz ao trocar a posição das respostas: 73% das notas iguais em todas as posições; diferença média entre a maior e a menor nota de 0,39 ponto.
+
+## IA especializada × IA genérica — avaliação humana às cegas
+
+| Critério | IA genérica | IA especializada |
+|---|---:|---:|
+| Clareza da resposta | 3,33 ± 0,65 (3,0) | 4,33 ± 0,65 (4,0) |
+| Organização das instruções | 2,83 ± 0,83 (3,0) | 4,50 ± 0,67 (5,0) |
+| Adequação ao perfil pedagógico | 1,58 ± 0,51 (2,0) | 4,92 ± 0,29 (5,0) |
+| Utilidade do apoio | 2,67 ± 0,89 (3,0) | 4,17 ± 0,58 (4,0) |
+| Qualidade das pistas graduais | 1,92 ± 0,90 (2,0) | 4,67 ± 0,49 (5,0) |
+| Apoio à interpretação de erros | 2,92 ± 1,08 (3,0) | 4,42 ± 0,51 (4,0) |
+| Consistência e correção técnica | 2,92 ± 0,90 (3,0) | 4,08 ± 0,67 (4,0) |
+| Adequação da estrutura visual | 1,75 ± 0,75 (2,0) | 4,92 ± 0,29 (5,0) |
+| Evita entregar a solução pronta | 1,33 ± 0,65 (1,0) | 4,75 ± 0,45 (5,0) |
+| **Média geral** | 2,36 ± 0,26 (2,3) | 4,53 ± 0,21 (4,5) |
+
+### IA especializada × IA genérica (n = 12 cenários)
+
+| Critério | IA especializada | IA genérica | Dif. (mediana) | W+ / W− | p | p (Holm) | r |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Clareza da resposta | 4,33 | 3,33 | 1,00 | 28,0 / 0,0 | 0,016 | 0,023 | 1,00 |
+| Organização das instruções | 4,50 | 2,83 | 2,00 | 66,0 / 0,0 | < 0,001 | 0,005 | 1,00 |
+| Adequação ao perfil pedagógico | 4,92 | 1,58 | 3,00 | 78,0 / 0,0 | < 0,001 | 0,004 | 1,00 |
+| Utilidade do apoio | 4,17 | 2,67 | 1,00 | 66,0 / 0,0 | < 0,001 | 0,005 | 1,00 |
+| Qualidade das pistas graduais | 4,67 | 1,92 | 3,00 | 78,0 / 0,0 | < 0,001 | 0,004 | 1,00 |
+| Apoio à interpretação de erros | 4,42 | 2,92 | 1,50 | 36,0 / 0,0 | 0,008 | 0,023 | 1,00 |
+| Consistência e correção técnica | 4,08 | 2,92 | 1,00 | 36,0 / 0,0 | 0,008 | 0,023 | 1,00 |
+| Adequação da estrutura visual | 4,92 | 1,75 | 3,00 | 78,0 / 0,0 | < 0,001 | 0,004 | 1,00 |
+| Evita entregar a solução pronta | 4,75 | 1,33 | 3,50 | 78,0 / 0,0 | < 0,001 | 0,004 | 1,00 |
+| **Média geral** | 4,53 | 2,36 | 2,11 | 78,0 / 0,0 | < 0,001 | — | 1,00 |
+
+### Concordância entre avaliadores
+
+| Comparação | Itens | Notas iguais | Diferença ≤ 1 | Kappa ponderado |
+|---|---:|---:|---:|---:|
+| avaliador_1 × juiz | 432 | 37% | 73% | 0,48 |
+
+Kappa de Cohen com pesos quadráticos. Cada nota humana é pareada com a nota do juiz em cada apresentação da mesma resposta.
 
 ## Características das respostas
 

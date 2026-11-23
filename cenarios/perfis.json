@@ -1,0 +1,78 @@
+[
+  {
+    "codigo": "P1",
+    "descricao": "P1 — Atenção sustentada",
+    "necessidades": [
+      "atencao_sustentada",
+      "sobrecarga_tarefas_longas"
+    ],
+    "tamanho_resposta": "curta",
+    "ritmo_pistas": "uma_por_vez",
+    "preferencias": [
+      "passo_a_passo"
+    ],
+    "nivel": "iniciante",
+    "observacoes": "Perde o foco em explicações longas; prefere uma tarefa por vez."
+  },
+  {
+    "codigo": "P2",
+    "descricao": "P2 — Instruções objetivas",
+    "necessidades": [
+      "instrucoes_objetivas"
+    ],
+    "tamanho_resposta": "curta",
+    "ritmo_pistas": "uma_por_vez",
+    "preferencias": [
+      "exemplos_primeiro"
+    ],
+    "nivel": "basico",
+    "observacoes": "Quer saber exatamente o que fazer; entende melhor com exemplos."
+  },
+  {
+    "codigo": "P3",
+    "descricao": "P3 — Organização",
+    "necessidades": [
+      "organizacao",
+      "previsibilidade"
+    ],
+    "tamanho_resposta": "media",
+    "ritmo_pistas": "uma_por_vez",
+    "preferencias": [
+      "passo_a_passo",
+      "perguntas_orientadoras"
+    ],
+    "nivel": "iniciante",
+    "observacoes": "Tem dificuldade para planejar as etapas de um exercício."
+  },
+  {
+    "codigo": "P4",
+    "descricao": "P4 — Sobrecarga com muita informação",
+    "necessidades": [
+      "sobrecarga_tarefas_longas",
+      "atencao_sustentada"
+    ],
+    "tamanho_resposta": "curta",
+    "ritmo_pistas": "uma_por_vez",
+    "preferencias": [
+      "analogias"
+    ],
+    "nivel": "nunca_programei",
+    "observacoes": "Fica sobrecarregado(a) com muitas informações ao mesmo tempo."
+  },
+  {
+    "codigo": "P5",
+    "descricao": "P5 — Previsibilidade e respostas detalhadas",
+    "necessidades": [
+      "previsibilidade",
+      "instrucoes_objetivas"
+    ],
+    "tamanho_resposta": "detalhada",
+    "ritmo_pistas": "todas",
+    "preferencias": [
+      "exemplos_primeiro",
+      "perguntas_orientadoras"
+    ],
+    "nivel": "intermediario",
+    "observacoes": "Gosta de explicações completas, sempre no mesmo formato."
+  }
+]

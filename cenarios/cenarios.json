@@ -1,0 +1,134 @@
+[
+  {
+    "numero": 1,
+    "titulo": "Variável impressa como texto",
+    "topico": "Variáveis",
+    "linguagem": "Python",
+    "perfil": "P4",
+    "grupo": null,
+    "duvida": "Por que meu programa mostra a palavra idade em vez da idade que eu digitei?",
+    "codigo": "idade = input(\"Qual a sua idade? \")\nprint(\"Você tem idade anos\")",
+    "erro": null
+  },
+  {
+    "numero": 2,
+    "titulo": "Concatenação de texto e número",
+    "topico": "Tipos de dados e conversão",
+    "linguagem": "Python",
+    "perfil": "P2",
+    "grupo": null,
+    "duvida": "Apareceu um erro quando tentei somar 1 na idade. O que significa?",
+    "codigo": "idade = int(input(\"Idade: \"))\nprint(\"Ano que vem você terá \" + idade + 1 + \" anos\")",
+    "erro": "Traceback (most recent call last):\n  File \"main.py\", line 2, in <module>\n    print(\"Ano que vem você terá \" + idade + 1 + \" anos\")\nTypeError: can only concatenate str (not \"int\") to str"
+  },
+  {
+    "numero": 3,
+    "titulo": "Condição que é sempre verdadeira",
+    "topico": "Estruturas condicionais",
+    "linguagem": "C",
+    "perfil": "P1",
+    "grupo": null,
+    "duvida": "Meu if sempre diz que o aluno foi aprovado, mesmo com nota baixa. Por quê?",
+    "codigo": "#include <stdio.h>\n\nint main() {\n    int nota;\n    scanf(\"%d\", &nota);\n    if (nota = 7) {\n        printf(\"Aprovado\\n\");\n    } else {\n        printf(\"Reprovado\\n\");\n    }\n    return 0;\n}",
+    "erro": null
+  },
+  {
+    "numero": 4,
+    "titulo": "Ordem dos else if",
+    "topico": "Estruturas condicionais",
+    "linguagem": "JavaScript",
+    "perfil": "P3",
+    "grupo": null,
+    "duvida": "Meu programa sempre mostra \"Regular\", mesmo quando a nota é 10. O que estou fazendo errado?",
+    "codigo": "function conceito(nota) {\n  if (nota >= 5) {\n    return \"Regular\";\n  } else if (nota >= 7) {\n    return \"Bom\";\n  } else if (nota >= 9) {\n    return \"Ótimo\";\n  }\n  return \"Insuficiente\";\n}\n\nconsole.log(conceito(10));",
+    "erro": null
+  },
+  {
+    "numero": 5,
+    "titulo": "Laço que para antes (perfil P1)",
+    "topico": "Estruturas de repetição",
+    "linguagem": "Python",
+    "perfil": "P1",
+    "grupo": "G1",
+    "duvida": "Não entendi por que meu for não está repetindo corretamente. Eu queria mostrar de 1 até 10.",
+    "codigo": "for i in range(1, 10):\n    print(i)",
+    "erro": null
+  },
+  {
+    "numero": 6,
+    "titulo": "Laço que para antes (perfil P5)",
+    "topico": "Estruturas de repetição",
+    "linguagem": "Python",
+    "perfil": "P5",
+    "grupo": "G1",
+    "duvida": "Não entendi por que meu for não está repetindo corretamente. Eu queria mostrar de 1 até 10.",
+    "codigo": "for i in range(1, 10):\n    print(i)",
+    "erro": null
+  },
+  {
+    "numero": 7,
+    "titulo": "Laço infinito",
+    "topico": "Estruturas de repetição",
+    "linguagem": "C",
+    "perfil": "P4",
+    "grupo": null,
+    "duvida": "Meu programa não para nunca e fica imprimindo 0 sem parar. Como resolvo?",
+    "codigo": "#include <stdio.h>\n\nint main() {\n    int i = 0;\n    while (i < 10) {\n        printf(\"%d\\n\", i);\n    }\n    return 0;\n}",
+    "erro": null
+  },
+  {
+    "numero": 8,
+    "titulo": "Função que não retorna valor (perfil P2)",
+    "topico": "Funções",
+    "linguagem": "Python",
+    "perfil": "P2",
+    "grupo": "G2",
+    "duvida": "Minha função soma funciona, mas quando uso o resultado dá erro. Por quê?",
+    "codigo": "def soma(a, b):\n    print(a + b)\n\ntotal = soma(2, 3) * 2\nprint(total)",
+    "erro": "5\nTraceback (most recent call last):\n  File \"main.py\", line 4, in <module>\n    total = soma(2, 3) * 2\nTypeError: unsupported operand type(s) for *: 'NoneType' and 'int'"
+  },
+  {
+    "numero": 9,
+    "titulo": "Função que não retorna valor (perfil P3)",
+    "topico": "Funções",
+    "linguagem": "Python",
+    "perfil": "P3",
+    "grupo": "G2",
+    "duvida": "Minha função soma funciona, mas quando uso o resultado dá erro. Por quê?",
+    "codigo": "def soma(a, b):\n    print(a + b)\n\ntotal = soma(2, 3) * 2\nprint(total)",
+    "erro": "5\nTraceback (most recent call last):\n  File \"main.py\", line 4, in <module>\n    total = soma(2, 3) * 2\nTypeError: unsupported operand type(s) for *: 'NoneType' and 'int'"
+  },
+  {
+    "numero": 10,
+    "titulo": "Erro de compilação",
+    "topico": "Sintaxe e mensagens de erro",
+    "linguagem": "Java",
+    "perfil": "P1",
+    "grupo": null,
+    "duvida": "O compilador mostra esse erro e eu não sei o que ele quer dizer.",
+    "codigo": "public class Main {\n    public static void main(String[] args) {\n        String nome = \"Ana\"\n        System.out.println(\"Olá, \" + nome);\n    }\n}",
+    "erro": "Main.java:3: error: ';' expected\n        String nome = \"Ana\"\n                           ^\n1 error"
+  },
+  {
+    "numero": 11,
+    "titulo": "Índice fora do vetor",
+    "topico": "Vetores e repetição",
+    "linguagem": "Java",
+    "perfil": "P5",
+    "grupo": null,
+    "duvida": "Meu programa mostra todos os números e depois dá um erro. O que aconteceu?",
+    "codigo": "public class Main {\n    public static void main(String[] args) {\n        int[] numeros = {4, 8, 15, 16, 23};\n        for (int i = 0; i <= numeros.length; i++) {\n            System.out.println(numeros[i]);\n        }\n    }\n}",
+    "erro": "4\n8\n15\n16\n23\nException in thread \"main\" java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 5\n\tat Main.main(Main.java:5)"
+  },
+  {
+    "numero": 12,
+    "titulo": "Organizar uma atividade",
+    "topico": "Organização da solução",
+    "linguagem": "Python",
+    "perfil": "P3",
+    "grupo": null,
+    "duvida": "Preciso fazer um programa que lê as notas de 10 alunos, calcula a média da turma e diz quantos alunos ficaram acima da média. Não sei por onde começar.",
+    "codigo": null,
+    "erro": null
+  }
+]

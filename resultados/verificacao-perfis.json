@@ -1,0 +1,1385 @@
+{
+  "gerado_em": "2026-11-20T17:41:00.591Z",
+  "repeticoes": 3,
+  "documento": [
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Fornecer instruções curtas e objetivas; dividir tarefas longas em etapas menores; evitar excesso de informação simultânea; verificar a compreensão frequentemente; usar etapas pequenas e sequenciais."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 3,
+        "necessidadesEsperadas": 3,
+        "necessidadesExtras": [
+          "organizacao"
+        ],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 2,
+        "necessidadesEsperadas": 2,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 0,
+        "necessidadesEsperadas": 0,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 0,
+        "preferenciasEsperadas": 0,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a chegar às respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 1,
+        "necessidadesEsperadas": 1,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": false,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-texto",
+      "nome": "Laudo fictício em PDF com texto",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda ver exemplos concretos antes da teoria; dicas graduais e verificação frequente da compreensão são recomendadas; manter rotina previsível e reduzir estímulos irrelevantes; uso de agenda e checklists é indicado; tempo adicional e pausas curtas em avaliações ajudam no rendimento."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-escaneado",
+      "nome": "Laudo fictício em PDF escaneado",
+      "repeticao": 1,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda apresentar exemplos concretos antes da teoria; recomenda dicas graduais para resolução de problemas; manter rotina e formato previsível; usar agenda, checklists e lembretes para organização; permitir pausas e tempo adicional em atividades prolongadas."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    },
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Fornecer instruções curtas e objetivas; dividir tarefas longas em etapas menores; evitar excesso de informação simultânea; verificar a compreensão frequentemente; usar etapas pequenas e sequenciais."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 3,
+        "necessidadesEsperadas": 3,
+        "necessidadesExtras": [
+          "organizacao"
+        ],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Prefere ver exemplos concretos antes da explicação teórica. Fornecer instruções em etapas e manter formato previsível ajuda no aprendizado."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 2,
+        "necessidadesEsperadas": 2,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 0,
+        "necessidadesEsperadas": 0,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 0,
+        "preferenciasEsperadas": 0,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a descobrir as respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 1,
+        "necessidadesEsperadas": 1,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": false,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-texto",
+      "nome": "Laudo fictício em PDF com texto",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda ver exemplos concretos antes da teoria; dicas graduais e verificação frequente da compreensão; manter rotina previsível e reduzir estímulos irrelevantes; uso de agenda e checklists é recomendado; tempo adicional e pausas curtas em avaliações."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-escaneado",
+      "nome": "Laudo fictício em PDF escaneado",
+      "repeticao": 2,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda apresentar exemplos concretos antes da teoria; recomenda dicas graduais para resolução de problemas; manter rotina e formato previsível; usar agenda, checklists e lembretes para organização; permitir pausas e tempo adicional em atividades prolongadas."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    },
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Fornecer instruções curtas e objetivas; dividir tarefas longas em etapas menores; evitar excesso de informação simultânea; verificar a compreensão frequentemente; usar etapas pequenas e sequenciais para facilitar o aprendizado."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 3,
+        "necessidadesEsperadas": 3,
+        "necessidadesExtras": [
+          "organizacao"
+        ],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 2,
+        "necessidadesEsperadas": 2,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 0,
+        "necessidadesEsperadas": 0,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": true,
+        "preferenciasAcertadas": 0,
+        "preferenciasEsperadas": 0,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a chegar às respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "comparacao": {
+        "necessidadesAcertadas": 1,
+        "necessidadesEsperadas": 1,
+        "necessidadesExtras": [],
+        "tamanhoCorreto": false,
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "termosClinicos": []
+      },
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-texto",
+      "nome": "Laudo fictício em PDF com texto",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda ver exemplos concretos antes da teoria; dicas graduais e verificação frequente da compreensão são recomendadas; manter rotina previsível e reduzir estímulos irrelevantes; uso de agenda e checklists é indicado; permitir tempo adicional e pausas em atividades longas."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    },
+    {
+      "id": "PDF-escaneado",
+      "nome": "Laudo fictício em PDF escaneado",
+      "repeticao": 3,
+      "perfil": {
+        "necessidades": [
+          "atencao_sustentada",
+          "instrucoes_objetivas",
+          "organizacao",
+          "sobrecarga_tarefas_longas",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro",
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere instruções curtas, objetivas e por escrito; tarefas longas devem ser divididas em etapas claras; ajuda apresentar exemplos concretos antes da teoria; recomenda dicas graduais para resolução de problemas; manter rotina e formato previsível; usar agenda, checklists e lembretes para organização."
+      },
+      "comparacao": null,
+      "termosClinicos": []
+    }
+  ],
+  "conversa": [
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "modo": "completo",
+      "repeticao": 1,
+      "perfilInicial": null,
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Oi! Vou fazer só 6 perguntas rápidas para te conhecer melhor; me conta, qual a maior dificuldade que você tem ao estudar programação: manter a atenção, organizar as etapas, textos longos, entender os erros ou outra coisa?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Eu me perco quando a explicação é muito longa."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, explicações longas cansam mesmo; você prefere explicações curtas, médias ou detalhadas?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Prefiro textos curtos, direto ao ponto."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal saber disso! E para entender um conceito, você prefere ver um exemplo primeiro, ouvir uma comparação com algo do dia a dia, ser questionado até descobrir ou seguir um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Entendo melhor com passo a passo."
+        },
+        {
+          "papel": "ia",
+          "texto": "Quando você encontra um erro ou trava num exercício, o que costuma fazer para resolver?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Normalmente eu copio o erro e procuro na internet."
+        },
+        {
+          "papel": "ia",
+          "texto": "Você prefere receber todas as dicas de uma vez ou uma de cada vez, pedindo a próxima conforme avança?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "Para finalizar, qual seu nível atual com programação: nunca programou, só viu o básico, faz exercícios simples sozinho ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante, vi o básico em aula."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 6,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere explicações curtas e diretas, se perde com textos longos; aprende melhor com passo a passo; costuma copiar erros e pesquisar na internet; prefere receber uma dica por vez; é iniciante que viu o básico em aula."
+      },
+      "comparacao": {
+        "camposAcertados": 3,
+        "camposEsperados": 3,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "modo": "complemento",
+      "repeticao": 1,
+      "perfilInicial": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Que bom ter você aqui! Já recebi suas orientações, só faltam 3 perguntinhas rápidas para ajustar tudo certinho. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Exemplo primeiro, depois a explicação."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, exemplos ajudam bastante! Você prefere receber as dicas uma por vez, pedindo a próxima, ou todas juntas para ver de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "E quanto à programação, você já fez programas maiores, faz exercícios simples sozinho, só viu o básico em aula ou nunca programou?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Faço exercícios simples sozinha."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "basico",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 2,
+        "necessidadesDoDocumento": 2,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "modo": "complemento",
+      "repeticao": 1,
+      "perfilInicial": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Que bom ter você aqui! Já anotei suas orientações e só faltam 3 perguntinhas rápidas para te conhecer melhor; você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto de exemplos."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, exemplos ajudam bastante! Você prefere receber as dicas uma por vez, pedindo a próxima quando estiver pronto, ou todas de uma vez para ter uma visão completa?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Todas as dicas juntas."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal saber disso! E qual seu nível de experiência com programação até agora: nunca programou, só viu o básico em aula, faz exercícios simples sozinho(a) ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Intermediário, já fiz vários programas com funções."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar suas preferências e experiência! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "todas",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "intermediario",
+        "observacoes": "Estudante com nível intermediário, prefere receber todas as dicas juntas e gosta de exemplos antes da explicação. Perfil ajustado para refletir essas preferências e experiência."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "modo": "complemento",
+      "repeticao": 1,
+      "perfilInicial": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a chegar às respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Olá! Já recebi suas orientações e agora faltam só 3 perguntas rápidas para te conhecer melhor. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto quando me fazem perguntas para eu pensar."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, você gosta de refletir com perguntas. Você prefere receber as dicas uma de cada vez, pedindo a próxima, ou todas juntas para ver de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica por vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "Você já tentou programar algum projeto maior, ou está mais familiarizado(a) só com o básico e exercícios simples?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela, você poderá revisar e ajustar seu perfil para que o aprendizado fique do jeitinho que você prefere."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; gosta de ser questionado para pensar e prefere dicas uma por vez; está no nível iniciante em programação."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 1,
+        "necessidadesDoDocumento": 1,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "modo": "completo",
+      "repeticao": 2,
+      "perfilInicial": null,
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Oi! Vamos fazer 6 perguntas rápidas para entender como você aprende melhor programação. Quais são as suas maiores dificuldades ao estudar programação: manter a atenção, organizar as etapas, textos longos, entender os erros ou outra coisa?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Eu me perco quando a explicação é muito longa."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, explicações longas cansam mesmo; você prefere explicações curtas, médias ou detalhadas?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Prefiro textos curtos, direto ao ponto."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal! Você aprende melhor vendo um exemplo primeiro, com comparações do dia a dia, sendo questionado até descobrir a resposta ou prefere um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Entendo melhor com passo a passo."
+        },
+        {
+          "papel": "ia",
+          "texto": "Quando você encontra um erro ou trava num exercício, o que costuma fazer para resolver?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Normalmente eu copio o erro e procuro na internet."
+        },
+        {
+          "papel": "ia",
+          "texto": "Você prefere receber todas as dicas de uma vez ou uma por vez, pedindo a próxima quando estiver pronto?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "E qual é o seu nível atual com programação: nunca programou, viu só o básico, faz exercícios simples sozinho ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante, vi o básico em aula."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela você pode revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 6,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere explicações curtas e diretas ao ponto; aprende melhor com passo a passo; costuma copiar erros e pesquisar na internet; prefere uma dica de cada vez; nível iniciante, já viu o básico em aula."
+      },
+      "comparacao": {
+        "camposAcertados": 3,
+        "camposEsperados": 3,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "modo": "complemento",
+      "repeticao": 2,
+      "perfilInicial": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Prefere ver exemplos concretos antes da explicação teórica. Fornecer instruções em etapas e manter formato previsível ajuda no aprendizado."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Ótimo, já entendi suas orientações e faltam só 3 perguntas rápidas para ajustar seu perfil; você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Exemplo primeiro, depois a explicação."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, você gosta de ver os exemplos primeiro mesmo. Prefere receber as dicas uma por vez, pedindo a próxima, ou todas juntas para ver de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, e você já chegou a programar algo mais complexo ou está começando agora com exercícios simples?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Faço exercícios simples sozinha."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar suas preferências! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "basico",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Prefere ver exemplos concretos antes da explicação teórica. Fornecer instruções em etapas e manter formato previsível ajuda no aprendizado."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 2,
+        "necessidadesDoDocumento": 2,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "modo": "complemento",
+      "repeticao": 2,
+      "perfilInicial": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Que bom ter você aqui! Já recebi suas orientações, só faltam 3 perguntas rápidas para entender como você aprende melhor. Você prefere aprender vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta, ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto de exemplos."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal! Você prefere receber as dicas uma de cada vez, pedindo a próxima, ou todas juntas para ver de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Todas as dicas juntas."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, obrigado! E qual seu nível atual com programação: nunca programou, só viu o básico em aula, faz exercícios simples sozinho(a) ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Intermediário, já fiz vários programas com funções."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "todas",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "intermediario",
+        "observacoes": "Estudante com nível intermediário, prefere exemplos antes da explicação e receber todas as dicas de uma vez. Perfil inicial ajustado conforme respostas."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "modo": "complemento",
+      "repeticao": 2,
+      "perfilInicial": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a descobrir as respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Olá! Já recebi suas orientações e faltam só 3 perguntas rápidas para ajustar seu perfil. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto quando me fazem perguntas para eu pensar."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, perguntas ajudam você a pensar melhor. Você prefere receber as dicas uma por vez, pedindo a próxima, ou todas juntas de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica por vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal saber disso! E sobre sua experiência, você já fez programas maiores, só exercícios simples sozinho, viu o básico em aula ou nunca programou?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar suas preferências! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; gosta de ser questionado para pensar; prefere dicas uma por vez; nível iniciante."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 1,
+        "necessidadesDoDocumento": 1,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "A",
+      "nome": "Persona A — laudo com recomendações sobre atenção",
+      "modo": "completo",
+      "repeticao": 3,
+      "perfilInicial": null,
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Oi! Vamos fazer só 6 perguntas rápidas para te conhecer melhor. Quais são suas maiores dificuldades ao estudar programação: manter a atenção, organizar as etapas, textos longos ou entender os erros?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Eu me perco quando a explicação é muito longa."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, explicações longas cansam mesmo; você prefere explicações curtas, médias ou detalhadas?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Prefiro textos curtos, direto ao ponto."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal saber disso! Você aprende melhor vendo um exemplo primeiro, com comparações do dia a dia, sendo questionado até encontrar a resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Entendo melhor com passo a passo."
+        },
+        {
+          "papel": "ia",
+          "texto": "Quando aparece uma mensagem de erro ou você trava num exercício, o que costuma fazer para seguir em frente?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Normalmente eu copio o erro e procuro na internet."
+        },
+        {
+          "papel": "ia",
+          "texto": "Você prefere receber as dicas uma de cada vez, pedindo a próxima, ou todas juntas de uma vez só?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "E sobre sua experiência, você já fez programas maiores, faz exercícios simples sozinho, só viu o básico em aula ou nunca programou?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante, vi o básico em aula."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar! Na próxima tela você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 6,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "curta",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "passo_a_passo"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Prefere explicações curtas e diretas para evitar cansaço; aprende melhor com passo a passo; costuma pesquisar erros na internet para avançar; está no nível iniciante, com o básico visto em aula."
+      },
+      "comparacao": {
+        "camposAcertados": 3,
+        "camposEsperados": 3,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "B",
+      "nome": "Persona B — relatório psicopedagógico sobre organização",
+      "modo": "complemento",
+      "repeticao": 3,
+      "perfilInicial": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Que bom ter você aqui! Já recebi suas orientações, faltam só 3 perguntas rápidas para te conhecer melhor. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Exemplo primeiro, depois a explicação."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, exemplos ajudam bastante! Você prefere receber todas as dicas de uma vez ou uma por vez, pedindo a próxima quando estiver pronto?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma de cada vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "E você, qual seu nível atual com programação: nunca programou, só viu o básico, faz exercícios simples sozinho ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Faço exercícios simples sozinha."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar suas preferências! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "organizacao",
+          "previsibilidade"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "basico",
+        "observacoes": "Apresenta dificuldade de organização e planejamento; recomenda-se rotina previsível e antecipar as atividades. Aprende melhor com exemplos concretos antes da teoria. Sugere-se apresentar as informações de forma gradual e estruturada. Prefere receber dicas uma por vez e já faz exercícios simples sozinho."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 2,
+        "necessidadesDoDocumento": 2,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "C",
+      "nome": "Persona C — laudo médico sem orientações pedagógicas",
+      "modo": "complemento",
+      "repeticao": 3,
+      "perfilInicial": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [],
+        "nivel": "iniciante",
+        "observacoes": ""
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Que bom ter você aqui! Já recebi suas orientações, faltam só 3 perguntas rápidas para te conhecer melhor. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto de exemplos."
+        },
+        {
+          "papel": "ia",
+          "texto": "Ótimo, exemplos são mesmo muito úteis! Você prefere receber as dicas uma de cada vez, pedindo a próxima, ou todas juntas para ter uma visão geral?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Todas as dicas juntas."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, obrigado por compartilhar! E qual seu nível de experiência com programação até agora: nunca programou, só viu o básico em aula, faz exercícios simples sozinho(a) ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Intermediário, já fiz vários programas com funções."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar tudo! Na próxima tela, você poderá revisar e ajustar seu perfil."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "todas",
+        "preferencias": [
+          "exemplos_primeiro"
+        ],
+        "nivel": "intermediario",
+        "observacoes": "Estudante com nível intermediário, prefere exemplos antes da explicação e receber todas as dicas juntas para ter uma visão geral."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 0,
+        "necessidadesDoDocumento": 0,
+        "termosClinicos": []
+      }
+    },
+    {
+      "id": "D",
+      "nome": "Persona D — relatório escolar sobre textos longos",
+      "modo": "complemento",
+      "repeticao": 3,
+      "perfilInicial": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a chegar às respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "mensagens": [
+        {
+          "papel": "ia",
+          "texto": "Olá! Já recebi suas orientações e só faltam 3 perguntinhas rápidas para te conhecer melhor. Você aprende melhor vendo um exemplo antes da explicação, com comparações do dia a dia, sendo questionado(a) até chegar à resposta ou com um passo a passo?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Gosto quando me fazem perguntas para eu pensar."
+        },
+        {
+          "papel": "ia",
+          "texto": "Entendi, você gosta de refletir enquanto aprende. Você prefere receber as dicas uma por vez, pedindo a próxima quando estiver pronto, ou todas de uma só vez para ter uma visão geral?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Uma dica por vez."
+        },
+        {
+          "papel": "ia",
+          "texto": "Legal saber disso! E até agora, qual seu nível com programação: nunca programou, só viu o básico em aula, faz exercícios simples sozinho ou já fez programas maiores?"
+        },
+        {
+          "papel": "estudante",
+          "texto": "Sou iniciante."
+        },
+        {
+          "papel": "ia",
+          "texto": "Obrigado por compartilhar suas preferências! Na próxima tela, você poderá revisar e ajustar seu perfil para que o ensino fique do jeitinho que você prefere."
+        }
+      ],
+      "turnos": 3,
+      "perguntasMultiplas": 0,
+      "reserva": false,
+      "perfil": {
+        "necessidades": [
+          "sobrecarga_tarefas_longas"
+        ],
+        "tamanho_resposta": "media",
+        "ritmo_pistas": "uma_por_vez",
+        "preferencias": [
+          "perguntas_orientadoras"
+        ],
+        "nivel": "iniciante",
+        "observacoes": "Evitar textos longos para não causar fadiga; usar perguntas que levem o estudante a chegar às respostas sozinho; oferecer dicas de forma gradual, uma por vez, para melhor compreensão."
+      },
+      "comparacao": {
+        "camposAcertados": 2,
+        "camposEsperados": 2,
+        "camposErrados": [],
+        "preferenciasAcertadas": 1,
+        "preferenciasEsperadas": 1,
+        "necessidadesMantidas": 1,
+        "necessidadesDoDocumento": 1,
+        "termosClinicos": []
+      }
+    }
+  ]
+}

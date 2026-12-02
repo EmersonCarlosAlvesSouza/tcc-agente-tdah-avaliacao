@@ -22,96 +22,65 @@ print("Você tem idade anos")
 
 ### IA genérica
 
-O problema do seu código é que você está imprimindo a palavra `"idade"` como uma string literal, e não o valor da variável `idade`.
+O problema do seu código é que você está imprimindo a palavra `"idade"` literalmente, e não o valor da variável `idade` que foi digitado pelo usuário.
 
-No seu `print`, você escreveu:
+No seu código:
 
 ```python
+idade = input("Qual a sua idade? ")
 print("Você tem idade anos")
 ```
 
-Isso vai imprimir exatamente o texto `"Você tem idade anos"`, porque tudo que está entre aspas é uma string fixa.
+A linha `print("Você tem idade anos")` imprime exatamente essa frase, sem substituir a palavra `idade` pelo valor da variável.
 
-Para imprimir o valor da variável `idade` dentro da frase, você precisa concatenar a variável ou usar alguma forma de formatação de strings.
+Para corrigir, você precisa inserir o valor da variável `idade` dentro da string. Existem várias formas de fazer isso em Python:
 
-Aqui estão algumas formas de corrigir:
-
-### 1. Usando vírgula no print (concatenação automática com espaço)
+### 1. Usando vírgula no print (concatenação automática com espaço):
 
 ```python
-idade = input("Qual a sua idade? ")
 print("Você tem", idade, "anos")
 ```
 
-### 2. Usando concatenação com `+` (lembre-se de converter para string se for número)
+### 2. Usando o operador `+` (atenção para converter idade para string):
 
 ```python
-idade = input("Qual a sua idade? ")
 print("Você tem " + idade + " anos")
 ```
 
-### 3. Usando `str.format()`
+### 3. Usando `str.format()`:
 
 ```python
-idade = input("Qual a sua idade? ")
 print("Você tem {} anos".format(idade))
 ```
 
-### 4. Usando f-strings (Python 3.6+)
+### 4. Usando f-strings (Python 3.6+):
+
+```python
+print(f"Você tem {idade} anos")
+```
+
+---
+
+**Exemplo completo usando f-string (mais moderno e legível):**
 
 ```python
 idade = input("Qual a sua idade? ")
 print(f"Você tem {idade} anos")
 ```
 
----
-
-**Dica:** Como `input()` sempre retorna uma string, se você quiser usar `idade` como número, pode converter para inteiro com `int(idade)`.
-
-Exemplo:
-
-```python
-idade = int(input("Qual a sua idade? "))
-print(f"Você tem {idade} anos")
-```
-
-Mas para imprimir, não é obrigatório converter.
-
----
-
-**Resumo:** Use formatação de strings para inserir o valor da variável dentro do texto.
+Assim, o valor digitado pelo usuário será mostrado corretamente na mensagem.
 
 ### IA especializada
 
-[Explicação de conceito]
-# Mostrar valor da variável na frase
-Seu programa mostra a palavra 'idade' porque está imprimindo o texto literalmente. Para mostrar o número digitado, é preciso juntar o texto com o valor guardado na variável.
+O problema está na linha do `print`. Quando você escreve "Você tem idade anos" entre aspas, o programa entende que é um texto fixo, não a variável `idade`. É como se fosse uma placa na rua dizendo exatamente "idade" em vez de mostrar o número real que você digitou.
 
-## Sobre o erro
-O programa não dá erro, mas o texto mostrado não inclui o número digitado, só a palavra escrita entre aspas.
+Por exemplo, se você tem uma variável chamada `nome` com o valor "Ana", e fizer `print("Olá nome")`, o programa vai mostrar "Olá nome", não "Olá Ana".
 
-## Passos
-1. Veja onde o programa escreve a frase que aparece na tela.
-2. Observe como o valor da variável `idade` pode ser incluído dentro da frase.
-3. Tente modificar a forma de mostrar a frase para que o valor digitado apareça junto com o texto.
+Para mostrar o valor que está guardado na variável, você precisa indicar isso no `print`, não só escrever o nome dela como texto.
 
-## Pistas
-Pista 1: Olhe para o que está dentro dos parênteses do `print`.
-Pista 2: Note que o texto entre aspas é mostrado exatamente como está, sem usar o valor da variável.
-Pista 3: Para mostrar o valor da variável, é preciso combinar o texto com o conteúdo de `idade`, não só escrever o nome dela.
+Agora, tente modificar a linha do `print` para que ele mostre a idade que você digitou, não a palavra "idade". O que você pode fazer para isso?
 
-## Ponto de atenção
-Não confunda escrever o nome da variável com mostrar o valor que ela guarda.
-
-## Pense nisso
-Como você pode juntar o texto com o valor guardado na variável para mostrar tudo junto?
-
-## Próximo passo
-Tente alterar o `print` para que ele mostre o texto e o valor da variável `idade` juntos.
-
-Dica de estudo: Pratique juntar texto e valores usando exemplos pequenos para entender como funciona.
-
-*Fontes:* Mayer (2020); Souza (2026); Henning, Summerfeldt e Parker (2022); Kofler et al. (2024); Denny et al. (2021); Souza (2026); McCall e Kölling (2019)
+*Fontes:* Mayer (2020); Kofler et al. (2024); Henning, Summerfeldt e Parker (2022); Souza (2026); Ma, Shen, Koedinger e Wu (2023); Souza (2026); McCall e Kölling (2019); Denny et al. (2021)
 
 ## Cenário 2 — Concatenação de texto e número
 
@@ -141,7 +110,7 @@ TypeError: can only concatenate str (not "int") to str
 
 ### IA genérica
 
-O erro ocorre porque você está tentando concatenar (juntar) strings com números inteiros diretamente usando o operador `+`. Em Python, não é possível somar ou concatenar uma string com um número inteiro sem converter o número para string antes.
+O erro ocorre porque você está tentando concatenar (juntar) strings com números inteiros diretamente usando o operador `+`. Em Python, você só pode concatenar strings com outras strings, não com números.
 
 No seu código:
 
@@ -149,62 +118,89 @@ No seu código:
 print("Ano que vem você terá " + idade + 1 + " anos")
 ```
 
-Aqui, `"Ano que vem você terá "` é uma string, `idade` é um inteiro, `1` é um inteiro, e `" anos"` é uma string. O Python não sabe como juntar esses tipos diferentes diretamente.
+Aqui, `"Ano que vem você terá "` é uma string, mas `idade` e `1` são inteiros. Python não sabe como juntar uma string com um inteiro diretamente, por isso gera o erro:
+
+```
+TypeError: can only concatenate str (not "int") to str
+```
+
+---
 
 ### Como corrigir?
 
-Você precisa converter o resultado da soma `idade + 1` para string antes de concatenar. Por exemplo:
+Você precisa converter os números para string antes de concatenar, ou usar outra forma de imprimir que lide com tipos diferentes.
+
+**Opção 1: Converter para string**
 
 ```python
 print("Ano que vem você terá " + str(idade + 1) + " anos")
 ```
 
-Ou, de forma mais moderna e recomendada, usar **f-strings** (disponível no Python 3.6+), que facilitam a formatação:
+Aqui, `idade + 1` é calculado primeiro (resultado inteiro), depois convertido para string com `str()`, e então concatenado com as outras strings.
+
+---
+
+**Opção 2: Usar vírgulas no print**
+
+O `print` aceita múltiplos argumentos separados por vírgula, e automaticamente converte para string e adiciona espaços entre eles:
+
+```python
+print("Ano que vem você terá", idade + 1, "anos")
+```
+
+---
+
+**Opção 3: Usar f-strings (Python 3.6+)**
 
 ```python
 print(f"Ano que vem você terá {idade + 1} anos")
 ```
 
+---
+
 ### Código corrigido completo:
+
+```python
+idade = int(input("Idade: "))
+print("Ano que vem você terá " + str(idade + 1) + " anos")
+```
+
+ou
+
+```python
+idade = int(input("Idade: "))
+print("Ano que vem você terá", idade + 1, "anos")
+```
+
+ou
 
 ```python
 idade = int(input("Idade: "))
 print(f"Ano que vem você terá {idade + 1} anos")
 ```
 
-Assim, o programa vai funcionar corretamente e imprimir a mensagem desejada.
+---
+
+Se precisar de mais ajuda, é só avisar!
 
 ### IA especializada
 
-[Entendendo um erro]
-# Erro de soma e concatenação em Python
-O erro indica que não é possível juntar texto com números diretamente usando '+'. Isso acontece porque o programa tenta somar texto com um número inteiro.
+Veja este exemplo simples:
 
-## Sobre o erro
-O erro 'TypeError: can only concatenate str (not "int") to str' significa que o programa tentou juntar texto com número sem converter o número para texto. Isso acontece na linha 2, onde a soma e concatenação ocorrem.
+```python
+numero = 5
+print("O número é " + str(numero))
+```
 
-## Passos
-1. Observe a linha que gera o erro, especialmente a operação que usa '+' para juntar valores.
-2. Verifique o tipo de cada valor que está sendo somado ou concatenado na linha do erro.
-3. Pense em como transformar números em texto para que possam ser juntados com outras palavras.
+Aqui, o número 5 foi convertido para texto com `str()` para poder juntar com a frase.
 
-## Pistas
-Pista 1: Olhe para a linha que imprime a mensagem e veja o que está sendo somado.
-Pista 2: Note que a mensagem de erro fala sobre juntar texto (str) com número (int).
-Pista 3: Como você faria para transformar o número 5 em texto para poder juntar com outras palavras?
+No seu código, o erro acontece porque você tenta juntar texto (`"Ano que vem você terá "`) com um número inteiro (`idade + 1`) diretamente, e Python não permite isso. A operação de juntar texto com texto chama-se concatenação, e só funciona entre textos.
 
-## Ponto de atenção
-Lembre-se que em Python não se pode juntar texto e número diretamente com '+', é preciso converter o número para texto antes.
+O problema está na parte do `print`, onde você soma `idade + 1` e tenta juntar com textos usando `+`. Isso causa o erro que diz que não dá para juntar texto com número.
 
-## Pense nisso
-Como você pode transformar um número em texto para juntar com outras palavras na mensagem?
+Para resolver, pense: como fazer para que o número que você quer mostrar vire texto antes de juntar? Tente mudar só essa parte e me conte o que acontece.
 
-## Próximo passo
-Tente converter a variável `idade` para texto antes de juntar com as outras partes da mensagem.
-
-Dica de estudo: Pratique converter números em texto usando funções específicas para entender melhor a concatenação.
-
-*Fontes:* Wood, Bruner e Ross (1976); Souza (2026); Mayer (2020); Henning, Summerfeldt e Parker (2022); Denny et al. (2021); McCall e Kölling (2019); Souza (2026)
+*Fontes:* Mayer (2020); Souza (2026); Mayer (2020); Zastudil et al. (2025); Denny et al. (2021); McCall e Kölling (2019); Souza (2026)
 
 ## Cenário 3 — Condição que é sempre verdadeira
 
@@ -244,19 +240,20 @@ O problema está na linha do seu `if`:
 if (nota = 7) {
 ```
 
-Você está usando o operador de **atribuição** `=` em vez do operador de **comparação** `==`.
+Aqui, você está usando o operador de **atribuição** `=` ao invés do operador de **comparação** `==`.
 
 O que acontece:
 
 - `nota = 7` atribui o valor 7 à variável `nota`.
-- A expressão `nota = 7` retorna o valor atribuído (7), que é um valor diferente de zero, e em C, qualquer valor diferente de zero é considerado `true`.
+- A expressão `nota = 7` retorna o valor atribuído, que é 7.
+- No contexto do `if`, qualquer valor diferente de zero é considerado verdadeiro.
 - Portanto, o `if` sempre será verdadeiro, e o programa sempre imprime "Aprovado".
 
 ---
 
-### Como corrigir:
+### Como corrigir
 
-Use o operador de comparação `==` para verificar se `nota` é igual a 7:
+Use o operador de comparação `==` para comparar o valor da variável:
 
 ```c
 if (nota == 7) {
@@ -264,7 +261,7 @@ if (nota == 7) {
 
 ---
 
-### Código corrigido:
+### Exemplo corrigido
 
 ```c
 #include <stdio.h>
@@ -272,7 +269,7 @@ if (nota == 7) {
 int main() {
     int nota;
     scanf("%d", &nota);
-    if (nota >= 7) {  // Geralmente a aprovação é para nota maior ou igual a 7
+    if (nota >= 7) {
         printf("Aprovado\n");
     } else {
         printf("Reprovado\n");
@@ -281,48 +278,38 @@ int main() {
 }
 ```
 
----
-
-### Observação adicional:
-
-- Normalmente, a aprovação é para notas **maiores ou iguais a 7**, então o ideal é usar `nota >= 7` no `if`.
-- Se você quiser verificar se a nota é exatamente 7, use `nota == 7`.
+Aqui, usei `nota >= 7` para considerar aprovado quem tem nota 7 ou mais.
 
 ---
 
-Se precisar de mais ajuda, é só avisar!
+### Resumo
+
+- Use `==` para comparar valores.
+- `=` é para atribuir valores.
+- Usar `=` dentro do `if` geralmente causa bugs, porque a condição sempre será verdadeira (exceto se atribuir zero).
+
+Se precisar, posso ajudar a revisar seu código!
 
 ### IA especializada
 
-[Explicação de conceito]
-# Erro na condição do if
-O problema está na condição do if que sempre é verdadeira. Isso acontece porque a condição usa um operador errado para comparar valores.
+O problema está na condição do seu `if`: você usou `nota = 7`. Esse sinal `=` é para atribuir valor, ou seja, você está dizendo "coloque 7 na variável nota" em vez de comparar se `nota` é igual a 7. Por isso, o `if` sempre considera verdadeiro, porque a atribuição retorna o valor atribuído, que é diferente de zero, e o programa imprime "Aprovado" sempre.
 
-## Sobre o erro
-O programa sempre imprime "Aprovado" porque a condição do if não compara, mas sim atribui o valor 7 para a variável `nota`. Isso faz a condição ser sempre verdadeira.
+Para entender melhor, veja este exemplo diferente:
 
-## Passos
-1. Leia a linha do if com atenção para identificar o que está sendo testado.
-2. Compare o que está dentro dos parênteses do if com o que deveria ser para testar se a nota é igual a 7.
-3. Teste o programa com uma nota diferente de 7 para ver se o resultado muda.
+```c
+int x = 5;
+if (x = 10) {
+    printf("Verdadeiro\n");
+} else {
+    printf("Falso\n");
+}
+```
 
-## Pistas
-Pista 1: Olhe para o símbolo que está entre `nota` e `7` na condição do if.
-Pista 2: Esse símbolo não está verificando se `nota` é igual a 7, mas sim atribuindo o valor 7 para `nota`.
-Pista 3: O que acontece quando você usa um operador que atribui valor dentro de uma condição? Isso faz a condição ser verdadeira ou falsa?
+Aqui, o `if` também vai sempre imprimir "Verdadeiro" porque está atribuindo 10 a `x`, não comparando.
 
-## Ponto de atenção
-Confundir o operador de comparação com o operador de atribuição dentro da condição do if.
+Agora, pense: para o `if` executar o bloco "Aprovado" apenas quando a nota for exatamente 7, que comparação você deveria usar na condição? Tente mudar essa linha e me diga o que acontece.
 
-## Pense nisso
-O que a condição do if precisa fazer para decidir corretamente se a nota é 7?
-
-## Próximo passo
-Rode o programa com a nota 5 e observe qual mensagem aparece.
-
-Dica de estudo: Pratique a diferença entre operadores de comparação e atribuição com exemplos simples.
-
-*Fontes:* Henning, Summerfeldt e Parker (2022); Mayer (2020); Kofler et al. (2024); Souza (2026); McCall e Kölling (2019); Souza (2026); Ma, Shen, Koedinger e Wu (2023)
+*Fontes:* Mayer (2020); Henning, Summerfeldt e Parker (2022); Kofler et al. (2024); Souza (2026); McCall e Kölling (2019); Souza (2026); Ma, Shen, Koedinger e Wu (2023)
 
 ## Cenário 4 — Ordem dos else if
 
@@ -357,15 +344,27 @@ console.log(conceito(10));
 
 ### IA genérica
 
-O problema está na ordem das condições do seu `if`. Você está verificando primeiro se a nota é maior ou igual a 5, e se essa condição for verdadeira, o código já retorna `"Regular"` e não verifica as outras condições.
+O problema está na ordem das condições do seu `if`. Em JavaScript (e em muitas outras linguagens), as condições são avaliadas de cima para baixo, e a primeira que for verdadeira será executada.
 
-Como 10 é maior que 5, a primeira condição é satisfeita e o programa retorna `"Regular"` sem chegar nas outras verificações.
+No seu código:
+
+```js
+if (nota >= 5) {
+  return "Regular";
+} else if (nota >= 7) {
+  return "Bom";
+} else if (nota >= 9) {
+  return "Ótimo";
+}
+```
+
+Quando a nota é 10, a condição `nota >= 5` é verdadeira, então o código retorna `"Regular"` imediatamente, sem verificar as outras condições.
 
 ### Como corrigir?
 
-Você deve verificar as condições do maior valor para o menor, assim:
+Você deve verificar as condições mais restritivas primeiro, ou seja, começar pelo maior valor:
 
-```javascript
+```js
 function conceito(nota) {
   if (nota >= 9) {
     return "Ótimo";
@@ -377,50 +376,49 @@ function conceito(nota) {
   return "Insuficiente";
 }
 
-console.log(conceito(10)); // Ótimo
+console.log(conceito(10)); // "Ótimo"
 ```
 
-### Explicação
+Agora, para `nota = 10`, a primeira condição `nota >= 9` será verdadeira, e o programa retornará `"Ótimo"`.
 
-- Primeiro verifica se a nota é maior ou igual a 9 (Ótimo).
-- Depois se é maior ou igual a 7 (Bom).
-- Depois se é maior ou igual a 5 (Regular).
-- Se não for nenhuma dessas, retorna Insuficiente.
+---
 
-Assim, para nota 10, o resultado será `"Ótimo"`.
+Se quiser, posso ajudar a melhorar ainda mais seu código!
 
 ### IA especializada
 
-[Explicação de conceito]
-# Ordem das condições no if
-O programa verifica as condições na ordem que aparecem e para no primeiro verdadeiro. Isso pode fazer com que uma condição mais geral apareça antes da mais específica, causando resultados inesperados.
+## Entendendo o problema na ordem das condições
 
-## Sobre o erro
-O programa não apresenta erro de sintaxe, mas a lógica das condições está invertida, fazendo com que o resultado sempre seja "Regular" para notas maiores ou iguais a 5.
+Seu programa sempre mostra "Regular" para a nota 10 porque o primeiro teste que ele faz é `nota >= 5`. Quando a nota é 10, essa condição é verdadeira, então ele já retorna "Regular" e não verifica as outras condições.
 
-## Passos
-1. Leia a primeira condição do if e pense para quais valores ela será verdadeira.
-2. Compare a segunda condição com a primeira: para quais valores ela deveria ser verdadeira?
-3. Observe a ordem das condições e pense se a mais específica está depois da mais geral.
-4. Reordene as condições para que as mais específicas sejam verificadas primeiro e teste com o valor 10.
+No seu código, as condições estão em ordem que faz com que as notas maiores nunca cheguem a ser testadas para "Bom" ou "Ótimo".
 
-## Pistas
-Pista 1: Observe a condição do primeiro if: para quais notas ela retorna "Regular"?
-Pista 2: A condição para "Regular" aceita notas maiores ou iguais a 5, então notas maiores que 7 ou 9 também entram nela.
-Pista 3: Se a nota 10 já satisfaz a primeira condição, as outras nunca são testadas. Como mudar a ordem para que notas maiores que 9 sejam reconhecidas primeiro?
+### Exemplo para entender melhor:
+Imagine um programa que decide o tamanho de uma camiseta baseado na idade:
+```javascript
+function tamanhoCamisa(idade) {
+  if (idade >= 10) {
+    return "Médio";
+  } else if (idade >= 15) {
+    return "Grande";
+  }
+  return "Pequeno";
+}
+console.log(tamanhoCamisa(16)); // Vai mostrar "Médio" e não "Grande"
+```
+Aqui, a idade 16 passa no primeiro teste `idade >= 10`, então o programa nunca chega a verificar se a idade é maior ou igual a 15.
 
-## Ponto de atenção
-Em estruturas condicionais encadeadas, a ordem das condições importa muito para o resultado final.
+### O que acontece no seu código?
+- A condição `nota >= 5` é verdadeira para 10, então ele retorna "Regular" e para.
+- As condições para "Bom" e "Ótimo" nunca são testadas para notas maiores.
 
-## Pense nisso
-Como a ordem das condições afeta qual texto é retornado para a nota 10?
+**Agora, pense:**
+- Qual condição deveria ser testada primeiro para que as notas maiores recebam o conceito correto?
+- Como você pode reorganizar as condições para que o programa funcione como esperado?
 
-## Próximo passo
-Reorganize as condições para que as notas maiores sejam verificadas antes das menores e rode o programa com o valor 10.
+Tente reorganizar as condições do seu código para resolver esse problema e me conte o que você fez e o que aconteceu ao testar.
 
-Dica de estudo: Estude a lógica das estruturas if-else e pratique escrevendo condições do mais específico para o mais geral.
-
-*Fontes:* Kofler et al. (2024); Souza (2026); Henning, Summerfeldt e Parker (2022); Wood, Bruner e Ross (1976); McCall e Kölling (2019); Souza (2026); Denny et al. (2021)
+*Fontes:* Souza (2026); Kofler et al. (2024); Henning, Summerfeldt e Parker (2022); Wood, Bruner e Ross (1976); Souza (2026); McCall e Kölling (2019)
 
 ## Cenário 5 — Laço que para antes (perfil P1)
 
@@ -444,16 +442,7 @@ for i in range(1, 10):
 
 ### IA genérica
 
-O seu código está quase correto, mas o motivo pelo qual ele não imprime até o número 10 é porque a função `range` em Python gera números **até, mas não incluindo**, o valor final.
-
-No seu código:
-
-```python
-for i in range(1, 10):
-    print(i)
-```
-
-O `range(1, 10)` gera os números de 1 até 9, **não incluindo o 10**.
+O seu código está quase correto, mas o motivo pelo qual ele não está mostrando o número 10 é porque a função `range` em Python gera números até o valor final **exclusivo**. Ou seja, `range(1, 10)` gera os números de 1 até 9, mas não inclui o 10.
 
 Se você quer imprimir de 1 até 10, precisa colocar o valor 11 como limite superior:
 
@@ -462,48 +451,28 @@ for i in range(1, 11):
     print(i)
 ```
 
-Assim, o `range` vai gerar os números de 1 até 10, e o `print` vai mostrar todos eles.
+Assim, o `range` vai gerar os números de 1 até 10, incluindo o 10.
 
 ---
 
 **Resumo:**
 
 - `range(início, fim)` gera números de `início` até `fim - 1`.
-- Para incluir o 10, use `range(1, 11)`.
+- Para incluir o número 10, use `range(1, 11)`.
 
-Se precisar de mais alguma coisa, é só falar!
+Se precisar de mais ajuda, é só avisar!
 
 ### IA especializada
 
-[Explicação de conceito]
-# Entenda o intervalo do range
-O comando `range(1, 10)` gera números de 1 até 9, não incluindo o 10. Isso é normal e esperado no Python.
+Seu `for` está quase certo, mas o problema está no limite final do `range(1, 10)`.
 
-## Sobre o erro
-Não há erro de sintaxe; o código roda, mas o resultado não inclui o 10 porque o `range` não inclui o limite superior.
+Em Python, o `range` inclui o número inicial (aqui, 1), mas exclui o número final (aqui, 10). Isso significa que ele vai contar de 1 até 9, não incluindo o 10.
 
-## Passos
-1. Observe quais números aparecem ao rodar seu código.
-2. Compare esses números com o que você esperava mostrar.
-3. Pesquise como o `range` funciona para entender seu comportamento.
+Por exemplo, se você usar `range(3, 6)`, ele vai gerar os números 3, 4 e 5, mas não o 6.
 
-## Pistas
-Pista 1: Olhe para os números que aparecem quando o código roda.
-Pista 2: Note que o último número mostrado é 9, não 10.
-Pista 3: O `range` inclui o primeiro número, mas não inclui o segundo; o que isso significa para o seu caso?
+Agora, pense: para que o `for` mostre os números de 1 até 10, qual número você deve colocar como limite final no `range`? Tente mudar isso e me conte o que aconteceu!
 
-## Ponto de atenção
-O `range` em Python sempre exclui o número final, o que pode confundir quem espera incluir esse número.
-
-## Pense nisso
-Se o `range(1, 10)` não inclui o 10, como você mudaria para que o 10 apareça?
-
-## Próximo passo
-Rode o código com `range(1, 11)` e veja o que acontece.
-
-Dica de estudo: Teste pequenos exemplos para entender como funções padrão funcionam.
-
-*Fontes:* Henning, Summerfeldt e Parker (2022); Souza (2026); Kofler et al. (2024); Mayer (2020); McCall e Kölling (2019); Souza (2026)
+*Fontes:* Henning, Summerfeldt e Parker (2022); Souza (2026); Kofler et al. (2024); Mayer (2020); Souza (2026); McCall e Kölling (2019)
 
 ## Cenário 6 — Laço que para antes (perfil P5)
 
@@ -528,51 +497,44 @@ for i in range(1, 10):
 
 ### IA genérica
 
-O problema do seu código é que o `range(1, 10)` gera números começando em 1 até **9**, pois o segundo parâmetro do `range` é exclusivo (não inclui o valor final).
+O seu código está quase correto! O problema é que a função `range(1, 10)` gera números de 1 até 9, **não incluindo o 10**. Isso acontece porque o segundo parâmetro do `range` é exclusivo (não é incluído na sequência).
 
-Se você quer mostrar de 1 até 10, precisa colocar o 11 como segundo parâmetro:
+Se você quer mostrar de 1 até 10, precisa usar:
 
 ```python
 for i in range(1, 11):
     print(i)
 ```
 
-Assim, o `range` vai gerar os números de 1 até 10, inclusive.
+Assim, o `range` vai gerar os números de 1 até 10, incluindo o 10.
+
+Resumo:
+- `range(início, fim)` gera números do `início` até `fim - 1`.
+- Para incluir o 10, use `range(1, 11)`.
 
 ### IA especializada
 
-[Explicação de conceito]
-# Entendendo o funcionamento do range
-O comando `range` em Python gera uma sequência de números que vai até um valor antes do limite superior. Por isso, ao usar `range(1, 10)`, o número 10 não aparece na repetição. É importante saber que o limite superior é exclusivo.
+Veja este exemplo simples em Python:
 
-## Sobre o erro
-Não há erro de sintaxe; o código roda, mas o laço não inclui o número 10 porque o `range` em Python não inclui o limite superior.
+```python
+for x in range(3, 6):
+    print(x)
+```
 
-## Passos
-1. Observe o que o `range(1, 5)` gera quando usado em um laço `for`.
-2. Rode um código simples que imprima os números gerados por `range(1, 5)` para ver quais valores aparecem.
-3. Compare os valores impressos com o que você esperava que aparecesse.
-4. Entenda que o segundo número no `range` é o limite que não será incluído na sequência.
-5. Reflita sobre como alterar o código para incluir o número 10 na impressão.
-6. Teste a alteração para confirmar que o número 10 aparece no resultado.
+Esse código imprime os números 3, 4 e 5, mas não imprime o 6. Isso acontece porque a função `range(inicio, fim)` gera números começando do valor `inicio` até um número **antes** do valor `fim`, ou seja, o `fim` não é incluído.
 
-## Pistas
-Pista 1: Olhe para o argumento do `range` que define o limite superior da sequência.
-Pista 2: O `range` gera números começando do primeiro valor, mas para antes do segundo valor.
-Pista 3: Para incluir o número 10, o limite superior do `range` precisa ser maior que 10.
+No seu código:
 
-## Ponto de atenção
-Lembre-se que o `range` inclui o número inicial, mas exclui o número final.
+```python
+for i in range(1, 10):
+    print(i)
+```
 
-## Pense nisso
-O que acontece se você usar `range(1, 11)` em vez de `range(1, 10)`?
+você quer mostrar os números de 1 até 10, mas o `range(1, 10)` gera números de 1 até 9, porque o 10 não é incluído. Por isso o 10 não aparece na saída.
 
-## Próximo passo
-Rode o código com `range(1, 11)` e observe quais números são impressos.
+Pense: que valor você deve colocar como limite final no `range` para que o 10 seja incluído na repetição? Tente mudar o número final e rode o código para ver o que acontece.
 
-Dica de estudo: Teste pequenos exemplos para entender como funções e comandos funcionam antes de aplicar no código maior.
-
-*Fontes:* Kofler et al. (2024); Wood, Bruner e Ross (1976); Souza (2026); Henning, Summerfeldt e Parker (2022); McCall e Kölling (2019); Souza (2026)
+*Fontes:* Kofler et al. (2024); Mayer (2020); Souza (2026); Henning, Summerfeldt e Parker (2022); Souza (2026); McCall e Kölling (2019)
 
 ## Cenário 7 — Laço infinito
 
@@ -603,9 +565,9 @@ int main() {
 
 ### IA genérica
 
-O problema do seu código é que a variável `i` nunca é incrementada dentro do laço `while`. Isso faz com que a condição `i < 10` seja sempre verdadeira (pois `i` permanece 0), e o programa entra em um loop infinito, imprimindo `0` repetidamente.
+O problema do seu programa é que a variável `i` nunca é incrementada dentro do laço `while`. Isso faz com que a condição `i < 10` seja sempre verdadeira (já que `i` começa em 0 e nunca muda), causando um loop infinito que imprime `0` repetidamente.
 
-Para resolver, você precisa incrementar `i` dentro do `while`, por exemplo usando `i++`.
+Para resolver, você precisa incrementar `i` dentro do `while`, assim o valor de `i` vai aumentando até que a condição `i < 10` se torne falsa e o loop pare.
 
 Veja o código corrigido:
 
@@ -626,35 +588,15 @@ Agora o programa vai imprimir os números de 0 a 9 e depois terminar normalmente
 
 ### IA especializada
 
-[Entendendo um erro]
-# Laço infinito imprimindo 0
-O programa não atualiza a variável que controla o laço. Por isso, a condição nunca muda e o laço roda para sempre.
+O problema está no laço `while`: ele imprime o valor de `i` mas nunca muda `i`. Isso faz o programa repetir para sempre, porque a condição `i < 10` continua verdadeira sempre que `i` é 0.
 
-## Sobre o erro
-O programa entra em um laço infinito porque a variável `i` nunca é incrementada dentro do `while`. Isso faz a condição `i < 10` ser sempre verdadeira, causando a repetição sem fim.
+Imagine que você quer contar de 1 a 5, mas fica falando "1" o tempo todo sem avançar. Para o computador, é igual: ele precisa que o valor de `i` aumente para que o laço pare quando `i` chegar a 10.
 
-## Passos
-1. Observe a variável usada na condição do laço `while`.
-2. Veja se essa variável é alterada dentro do laço.
-3. Pense no que precisa acontecer para que a condição do laço fique falsa e o programa pare.
+Veja este exemplo diferente: se você tem uma variável `contador` que começa em 1 e, dentro do laço, você soma 1 a ela a cada repetição, o laço para quando `contador` ultrapassa 5.
 
-## Pistas
-Pista 1: Olhe para a variável `i` na condição do `while`.
-Pista 2: Veja se há alguma linha que muda o valor de `i` dentro do laço.
-Pista 3: O que acontece se `i` nunca mudar? Como o laço saberia quando parar?
+Agora, tente pensar: o que falta no seu laço para o valor de `i` mudar e o programa parar? Faça essa mudança e rode o programa para ver o que acontece.
 
-## Ponto de atenção
-Esquecer de atualizar a variável que controla o laço é uma armadilha comum em repetições.
-
-## Pense nisso
-O que precisa acontecer com `i` dentro do laço para que ele pare de imprimir 0?
-
-## Próximo passo
-Adicione uma ação dentro do laço que mude o valor de `i` e rode o programa para ver o resultado.
-
-Dica de estudo: Teste mudanças pequenas no código e observe o efeito imediatamente.
-
-*Fontes:* Henning, Summerfeldt e Parker (2022); Wood, Bruner e Ross (1976); Kofler et al. (2024); Souza (2026); Souza (2026); McCall e Kölling (2019); Ma, Shen, Koedinger e Wu (2023)
+*Fontes:* Kofler et al. (2024); Henning, Summerfeldt e Parker (2022); Mayer (2020); Wood, Bruner e Ross (1976); Souza (2026); McCall e Kölling (2019); Ma, Shen, Koedinger e Wu (2023)
 
 ## Cenário 8 — Função que não retorna valor (perfil P2)
 
@@ -688,7 +630,9 @@ TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
 
 ### IA genérica
 
-O erro ocorre porque sua função `soma` **não retorna nenhum valor**, ela apenas imprime o resultado. Em Python, quando uma função não tem um `return`, ela retorna `None` por padrão.
+O erro acontece porque sua função `soma` **não retorna** um valor, ela apenas imprime o resultado.
+
+Em Python, quando uma função não tem um `return`, ela retorna `None` por padrão.
 
 No seu código:
 
@@ -696,11 +640,11 @@ No seu código:
 def soma(a, b):
     print(a + b)  # Apenas imprime, não retorna
 
-total = soma(2, 3) * 2  # Aqui soma(2, 3) é None, e None * 2 dá erro
+total = soma(2, 3) * 2  # soma(2, 3) retorna None, e None * 2 dá erro
 print(total)
 ```
 
-Ao fazer `soma(2, 3) * 2`, você está tentando multiplicar `None` por 2, o que não é permitido, gerando o erro:
+Aqui, `soma(2, 3)` imprime `5`, mas retorna `None`. Então, a linha `total = soma(2, 3) * 2` é equivalente a `total = None * 2`, que gera o erro:
 
 ```
 TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
@@ -710,61 +654,51 @@ TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
 
 ### Como corrigir?
 
-Você deve fazer a função **retornar** o valor da soma, e não apenas imprimir:
+Você deve fazer a função **retornar** o resultado da soma, assim:
 
 ```python
 def soma(a, b):
-    return a + b  # Retorna o resultado
+    return a + b
 
-total = soma(2, 3) * 2  # Agora soma(2, 3) retorna 5, e 5 * 2 = 10
-print(total)  # Imprime 10
+total = soma(2, 3) * 2
+print(total)
 ```
 
-Se quiser, pode imprimir dentro da função e também retornar, mas para usar o valor em expressões, o `return` é essencial.
+Saída:
+
+```
+10
+```
+
+Se quiser imprimir o resultado dentro da função, pode fazer, mas o retorno é o que importa para usar o valor fora da função.
 
 ---
 
 ### Resumo
 
-- `print()` exibe um valor na tela, mas não retorna nada (retorna `None`).
-- `return` envia o valor de volta para quem chamou a função.
-- Para usar o resultado da função em cálculos, use `return`.
-
----
-
-Se precisar, posso ajudar a ajustar seu código!
+- `print()` só exibe o valor, não o retorna.
+- Funções sem `return` retornam `None`.
+- Para usar o resultado da função em cálculos, ela precisa retornar o valor.
 
 ### IA especializada
 
-[Entendendo um erro]
-# Função sem retorno causa erro
-Sua função imprime a soma, mas não retorna o valor. Por isso, a variável recebe None e o erro ocorre ao tentar multiplicar.
+Veja este exemplo simples:
+```python
+def multiplica_por_dois(x):
+    return x * 2
 
-## Sobre o erro
-O erro 'TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'' indica que você tentou multiplicar um valor que é None (ausência de valor) por um número. Isso acontece porque a função não retornou um valor, apenas imprimiu.
+resultado = multiplica_por_dois(5)
+print(resultado)
+```
+Aqui, a função devolve um valor com `return`, que é guardado na variável `resultado`.
 
-## Passos
-1. Observe o que a função `soma` faz com o resultado da soma.
-2. Verifique o que a função retorna ao ser chamada.
-3. Compare o valor retornado pela função com o que você espera usar na multiplicação.
+No seu código, a função `soma` usa `print` para mostrar o resultado, mas não devolve nada para quem chamou. Por isso, quando você faz `total = soma(2, 3) * 2`, o valor de `soma(2, 3)` é `None` (nada), e não um número, causando erro.
 
-## Pistas
-Pista 1: Olhe para a linha que define a função `soma` e veja o que ela faz com `a + b`.
-Pista 2: A função imprime o resultado, mas não tem uma instrução que envie um valor de volta para quem chamou.
-Pista 3: O erro indica que o valor usado na multiplicação é do tipo None, que é o que uma função retorna quando não tem um retorno explícito.
+O problema está na função: ela não devolve o valor da soma, só mostra na tela. Isso faz `total` receber `None`.
 
-## Ponto de atenção
-Funções que só imprimem não podem ser usadas diretamente em expressões que esperam valores.
+Agora, tente pensar: para que a variável `total` receba o resultado da soma, o que a função `soma` precisa fazer diferente?
 
-## Pense nisso
-O que a função `soma` precisa fazer para que o valor da soma possa ser usado depois?
-
-## Próximo passo
-Modifique a função para que ela envie o resultado da soma para quem a chamou.
-
-Dica de estudo: Pratique funções com e sem retorno para entender a diferença entre imprimir e retornar valores.
-
-*Fontes:* Ross et al. (2025); Wood, Bruner e Ross (1976); Mayer (2020); Kofler et al. (2024); Souza (2026); Ma, Shen, Koedinger e Wu (2023); McCall e Kölling (2019)
+*Fontes:* Mayer (2020); Wood, Bruner e Ross (1976); Kofler et al. (2024); Henning, Summerfeldt e Parker (2022); McCall e Kölling (2019); Souza (2026); Ma, Shen, Koedinger e Wu (2023); Denny et al. (2021)
 
 ## Cenário 9 — Função que não retorna valor (perfil P3)
 
@@ -800,35 +734,47 @@ TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
 
 ### IA genérica
 
-O erro ocorre porque sua função `soma` **não retorna nenhum valor**, ela apenas imprime o resultado da soma. Em Python, quando uma função não tem um `return`, ela retorna `None` por padrão.
+O erro ocorre porque sua função `soma` **não retorna um valor**, ela apenas imprime o resultado da soma.
+
+Em Python, se uma função não tem um `return`, ela retorna `None` por padrão.
 
 No seu código:
 
 ```python
 def soma(a, b):
-    print(a + b)  # Apenas imprime, não retorna
+    print(a + b)  # imprime o resultado, mas não retorna nada
 
-total = soma(2, 3) * 2  # soma(2, 3) retorna None, e None * 2 dá erro
+total = soma(2, 3) * 2  # soma(2, 3) retorna None, então None * 2 gera erro
 print(total)
 ```
 
-Aqui, `soma(2, 3)` imprime `5`, mas retorna `None`. Então a expressão `None * 2` gera o erro `TypeError`.
+Quando você faz `soma(2, 3) * 2`, está tentando multiplicar `None * 2`, o que não é permitido, gerando o erro:
+
+```
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+```
 
 ---
 
 ### Como corrigir?
 
-Você deve fazer a função **retornar** o valor da soma, e não só imprimir:
+Você deve **retornar** o resultado da soma na função, assim:
 
 ```python
 def soma(a, b):
-    return a + b  # Retorna o resultado
+    return a + b  # retorna o resultado da soma
 
-total = soma(2, 3) * 2  # Agora soma(2, 3) retorna 5, e 5 * 2 = 10
-print(total)  # Imprime 10
+total = soma(2, 3) * 2  # agora soma(2, 3) retorna 5, e 5 * 2 = 10
+print(total)
 ```
 
-Se quiser imprimir dentro da função e também usar o valor, pode fazer assim:
+Saída:
+
+```
+10
+```
+
+Se quiser imprimir o resultado dentro da função e também usar o valor, pode fazer assim:
 
 ```python
 def soma(a, b):
@@ -842,44 +788,31 @@ print(total)
 
 ---
 
-### Resumo
-
-- `print` só mostra o valor na tela, **não retorna** nada para ser usado.
-- `return` envia o valor para quem chamou a função.
-- Para usar o resultado da função em cálculos, ela precisa usar `return`.
+**Resumo:** Use `return` para devolver valores de funções quando precisar usar o resultado depois. `print` apenas exibe na tela, não retorna valor.
 
 ### IA especializada
 
-[Entendendo um erro]
-# Erro ao usar resultado da função
-A função imprime o valor, mas não retorna nada, então o resultado é vazio (None). Multiplicar por um número dá erro porque None não é número.
+## Entendendo o problema com a função
 
-## Sobre o erro
-O erro indica que a função não retornou um valor, então `total` ficou com valor vazio (None). Multiplicar None por 2 não é permitido, causando o erro na linha 4.
+O erro que você recebeu diz que está tentando multiplicar um valor do tipo `NoneType` por um número inteiro. Isso acontece porque sua função `soma` não está retornando um valor, ela só imprime o resultado da soma.
 
-## Passos
-1. Leia o que a função faz com o valor calculado.
-2. Veja o que a função devolve quando termina.
-3. Observe o que a variável `total` recebe após chamar a função.
-4. Entenda por que multiplicar `total` por 2 causa erro.
+### Por que isso importa?
+Quando você chama `total = soma(2, 3) * 2`, o Python executa `soma(2, 3)`. Como sua função só imprime o resultado, ela não devolve nenhum valor para ser usado na multiplicação. Em Python, quando uma função não tem um comando para devolver um valor, ela retorna `None` por padrão.
 
-## Pistas
-Pista 1: Olhe para o que a função faz com `a + b` dentro dela.
-Pista 2: Note se a função usa a palavra para devolver um valor.
-Pista 3: Veja o que a variável `total` recebe depois da chamada da função.
+### Exemplo para entender melhor
+Imagine uma função que só mostra uma mensagem, mas não devolve nada:
+```python
+ def diga_ola():
+     print("Olá!")
 
-## Ponto de atenção
-Funções que só imprimem valores não devolvem resultado para usar depois.
+resultado = diga_ola() * 3
+```
+Aqui, `diga_ola()` imprime "Olá!", mas não devolve valor. Tentar multiplicar `resultado` por 3 dará o mesmo erro, porque `resultado` é `None`.
 
-## Pense nisso
-O que a função `soma` devolve para quem a chamou?
+## O que fazer?
+Pense: para usar o resultado da soma em outras operações, o que sua função precisa fazer além de imprimir? Tente modificar sua função para que ela "devolva" o valor da soma, e depois teste o código novamente. Conte o que aconteceu!
 
-## Próximo passo
-Verifique se a função `soma` está devolvendo um valor com a palavra correta.
-
-Dica de estudo: Pratique a diferença entre imprimir um valor e devolver um valor em funções.
-
-*Fontes:* Ross et al. (2025); Wood, Bruner e Ross (1976); Mayer (2020); Kofler et al. (2024); Souza (2026); Ma, Shen, Koedinger e Wu (2023); McCall e Kölling (2019)
+*Fontes:* Kofler et al. (2024); Wood, Bruner e Ross (1976); Mayer (2020); Henning, Summerfeldt e Parker (2022); McCall e Kölling (2019); Souza (2026); Ma, Shen, Koedinger e Wu (2023); Denny et al. (2021)
 
 ## Cenário 10 — Erro de compilação
 
@@ -920,17 +853,23 @@ O erro que o compilador está mostrando é:
 error: ';' expected
 ```
 
-Isso significa que está faltando um ponto e vírgula (`;`) no final da linha.
+Isso significa que está faltando um ponto e vírgula (`;`) no final da linha 3 do seu código.
 
-No seu código, na linha:
+No seu código:
 
 ```java
 String nome = "Ana"
 ```
 
-você esqueceu de colocar o ponto e vírgula ao final da instrução. Em Java, cada instrução deve terminar com `;`.
+Você esqueceu de colocar o `;` no final da linha. Em Java, toda declaração precisa terminar com ponto e vírgula.
 
-O código corrigido fica assim:
+Corrija para:
+
+```java
+String nome = "Ana";
+```
+
+Código corrigido completo:
 
 ```java
 public class Main {
@@ -941,37 +880,15 @@ public class Main {
 }
 ```
 
-Depois de adicionar o ponto e vírgula, o erro deve desaparecer.
+Depois de corrigir isso, seu código deve compilar e rodar normalmente.
 
 ### IA especializada
 
-[Entendendo um erro]
-# Erro de sintaxe: ponto e vírgula
-O erro indica que o compilador esperava um ponto e vírgula no final da linha 3. Isso é necessário para terminar a instrução em Java.
+O erro que o compilador mostra indica que está faltando um ponto e vírgula (`;`) no final da linha 3, onde você declara a variável `nome`. Em Java, cada comando precisa terminar com esse ponto e vírgula para o compilador entender que aquela instrução acabou.
 
-## Sobre o erro
-O erro 'error: ';' expected' significa que o compilador esperava encontrar um ponto e vírgula no final da linha 3, mas não encontrou. Isso impede o programa de compilar.
+Por exemplo, imagine que você está escrevendo uma lista de tarefas e precisa colocar um ponto final em cada item para separar um do outro. Aqui, o compilador está esperando esse "ponto final" para saber que a declaração da variável terminou.
 
-## Passos
-1. Vá até a linha 3 do código.
-2. Observe o final da linha 3, onde está a declaração da variável `nome`.
-3. Verifique se a linha termina com o caractere que indica o fim da instrução em Java.
-
-## Pistas
-Pista 1: Olhe para o final da linha 3, onde está a variável `nome`.
-Pista 2: Veja se a linha 3 termina com o símbolo que separa as instruções em Java.
-Pista 3: A mensagem diz que falta um símbolo específico para terminar a linha 3; qual símbolo costuma finalizar declarações?
-
-## Ponto de atenção
-Em Java, cada instrução deve terminar com um ponto e vírgula para o compilador entender onde termina uma linha de código.
-
-## Pense nisso
-O que falta no final da linha 3 para que o compilador reconheça o fim da instrução?
-
-## Próximo passo
-Adicione o símbolo que indica o fim da instrução na linha 3 e tente compilar novamente.
-
-Dica de estudo: Pratique identificar onde cada instrução termina em pequenos trechos de código para evitar erros de sintaxe.
+Olhe a linha onde você escreveu `String nome = "Ana"` e veja se falta algo no final que indica o fim da instrução. Tente corrigir isso e me conte o que acontece.
 
 *Fontes:* Mayer (2020); Henning, Summerfeldt e Parker (2022); Souza (2026); Wood, Bruner e Ross (1976); McCall e Kölling (2019); Denny et al. (2021)
 
@@ -1014,21 +931,24 @@ Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: Index 5 out
 
 ### IA genérica
 
-O erro acontece porque o seu laço `for` está tentando acessar um índice que não existe no array.
+O erro ocorre porque o seu laço `for` está tentando acessar um índice que não existe no array.
 
-No seu código:
+Vamos analisar o seu código:
 
 ```java
+int[] numeros = {4, 8, 15, 16, 23};
 for (int i = 0; i <= numeros.length; i++) {
     System.out.println(numeros[i]);
 }
 ```
 
-Você está usando a condição `i <= numeros.length`. Como o array `numeros` tem tamanho 5, os índices válidos vão de 0 até 4. Quando `i` chega a 5, o programa tenta acessar `numeros[5]`, que não existe, causando a exceção `ArrayIndexOutOfBoundsException`.
+- O array `numeros` tem 5 elementos, com índices de 0 a 4.
+- O laço está usando a condição `i <= numeros.length`, ou seja, `i` vai de 0 até 5 (inclusive).
+- Quando `i` chega a 5, o programa tenta acessar `numeros[5]`, que não existe, gerando o erro `ArrayIndexOutOfBoundsException`.
 
 **Como corrigir:**
 
-Altere a condição do laço para `i < numeros.length`:
+Mude a condição do laço para `i < numeros.length`:
 
 ```java
 for (int i = 0; i < numeros.length; i++) {
@@ -1036,48 +956,30 @@ for (int i = 0; i < numeros.length; i++) {
 }
 ```
 
-Assim, o laço vai iterar pelos índices 0, 1, 2, 3 e 4, que são válidos, e não tentará acessar o índice 5.
+Assim, `i` vai de 0 até 4, que são os índices válidos do array.
 
 ---
 
-**Resumo:**
-
-- `numeros.length` é 5.
-- Índices válidos: 0, 1, 2, 3, 4.
-- Usar `i <= numeros.length` tenta acessar índice 5, que não existe.
-- Use `i < numeros.length` para evitar o erro.
+**Resumo:**  
+Troque `i <= numeros.length` por `i < numeros.length` para evitar acessar índices fora do array.
 
 ### IA especializada
 
-[Entendendo um erro]
-# Erro de índice fora do limite
-O programa imprime os números corretamente, mas depois tenta acessar uma posição que não existe no vetor, causando o erro. Isso acontece porque o índice usado ultrapassa o tamanho do vetor.
+Vamos analisar um exemplo simples para entender o problema:
 
-## Sobre o erro
-A mensagem `ArrayIndexOutOfBoundsException` indica que o programa tentou acessar uma posição do vetor que não existe. Isso ocorre na linha 5, dentro do laço, quando o índice `i` é 5, mas o vetor tem índices de 0 a 4.
+```java
+int[] valores = {10, 20, 30};
+for (int i = 0; i < valores.length; i++) {
+    System.out.println(valores[i]);
+}
+```
+Esse código imprime todos os valores do vetor sem erro.
 
-## Passos
-1. Observe o valor de `numeros.length` e o intervalo de índices válidos para acessar o vetor.
-2. Verifique a condição do laço `for` para entender até qual índice ele está tentando acessar.
-3. Compare o índice atual do laço com o tamanho do vetor para identificar onde ocorre o acesso inválido.
+Agora, no seu código, o erro acontece porque o laço `for` está usando a condição `i <= numeros.length`. O vetor `numeros` tem 5 elementos, então `numeros.length` é 5, mas os índices válidos para acessar os elementos vão de 0 até 4 (ou seja, `numeros[0]` até `numeros[4]`). Quando o `for` tenta acessar `numeros[5]`, ele sai do limite do vetor, causando o erro `ArrayIndexOutOfBoundsException`.
 
-## Pistas
-Pista 1: Olhe para o valor de `numeros.length` e pense quais índices são válidos para o vetor.
-Pista 2: O laço usa `i <= numeros.length`, então veja o que acontece quando `i` é igual a `numeros.length`.
-Pista 3: O erro indica que o índice 5 foi acessado, mas o vetor tem tamanho 5; qual é o maior índice válido para acessar o vetor?
+Pense: qual comparação na condição do `for` permitiria que o índice `i` fique dentro dos limites válidos do vetor? Tente ajustar a condição do laço para evitar acessar um índice que não existe e rode o programa para ver o que acontece.
 
-## Ponto de atenção
-Lembre-se que os índices de um vetor em Java começam em 0 e vão até `length - 1`.
-
-## Pense nisso
-Qual é o maior índice válido para acessar o vetor `numeros` com tamanho 5?
-
-## Próximo passo
-Verifique a condição do laço `for` e veja se ela permite acessar índices além do tamanho do vetor.
-
-Dica de estudo: Anote os índices válidos de um vetor para visualizar melhor o acesso durante o laço.
-
-*Fontes:* Kofler et al. (2024); Souza (2026); Mayer (2020); Henning, Summerfeldt e Parker (2022); McCall e Kölling (2019); Souza (2026); Denny et al. (2021)
+*Fontes:* Kofler et al. (2024); Henning, Summerfeldt e Parker (2022); Mayer (2020); Souza (2026); McCall e Kölling (2019); Souza (2026); Denny et al. (2021)
 
 ## Cenário 12 — Organizar uma atividade
 
@@ -1127,45 +1029,27 @@ for nota in notas:
 
 # Mostrar os resultados
 print(f"\nMédia da turma: {media:.2f}")
-print(f"Quantidade de alunos acima da média: {acima_da_media}")
+print(f"Número de alunos acima da média: {acima_da_media}")
 ```
 
-### Como funciona:
-- Usamos uma lista para guardar as notas.
-- O `for` lê as notas uma por uma.
-- Calculamos a média somando todas as notas e dividindo pelo total.
+### Explicação:
+- Usamos uma lista `notas` para armazenar as notas.
+- O `for` lê as notas uma a uma.
+- Calculamos a média somando todas as notas e dividindo pelo número de alunos.
 - Depois, verificamos quantas notas são maiores que a média.
 - Por fim, mostramos a média e a quantidade de alunos acima da média.
 
-Se quiser, posso ajudar a melhorar ou adaptar o programa!
+Se quiser, posso ajudar a melhorar o programa ou adicionar validação para as notas! Quer?
 
 ### IA especializada
 
-[Organizando a atividade]
-# Organize o programa em etapas claras
-Dividir o problema em partes facilita a programação e o entendimento. Primeiro, leia as notas; depois, calcule a média; por fim, conte quantos alunos ficaram acima da média.
+Vamos organizar o programa em etapas para facilitar o entendimento e a programação. Para resolver o problema, podemos dividir em três partes principais:
 
-## Passos
-1. Liste as ações que o programa precisa fazer, uma por uma.
-2. Escreva um pequeno código para ler as notas e armazená-las.
-3. Calcule a média das notas armazenadas.
-4. Conte quantos alunos têm nota maior que a média e mostre o resultado.
+1. **Ler as notas dos 10 alunos** e guardar em uma lista ou conjunto de variáveis.
+2. **Calcular a média da turma** usando as notas lidas.
+3. **Contar quantos alunos ficaram acima da média** e mostrar esse resultado.
 
-## Pistas
-Pista 1: Olhe para o enunciado e identifique as tarefas principais que o programa deve fazer.
-Pista 2: Pense em como guardar as notas para depois usar no cálculo da média.
-Pista 3: Para contar alunos acima da média, você precisa comparar cada nota com o valor da média; como fazer isso?
+Para começar, vamos focar na primeira parte: ler as notas dos alunos. Você sabe como ler um número digitado pelo usuário e guardar em uma variável? Se sim, tente escrever um código que leia a nota de um aluno e mostre essa nota na tela. Se não souber, me diga para eu explicar como fazer essa leitura em Python.
 
-## Ponto de atenção
-Não tente fazer tudo de uma vez; programe uma etapa, teste, e só depois passe para a próxima.
-
-## Pense nisso
-Quais são as etapas que seu programa precisa executar para resolver o problema?
-
-## Próximo passo
-Liste as ações que o programa precisa fazer, uma por uma.
-
-Dica de estudo: Divida tarefas grandes em pequenos passos e programe um de cada vez.
-
-*Fontes:* Souza (2026); Kofler et al. (2024); Mayer (2020); National Institute of Mental Health (2024); Souza (2026); McCall e Kölling (2019); Ma, Shen, Koedinger e Wu (2023)
+*Fontes:* Souza (2026); National Institute of Mental Health (2024); Wood, Bruner e Ross (1976); Souza (2026); McCall e Kölling (2019)
 

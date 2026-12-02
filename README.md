@@ -8,7 +8,7 @@ Este repositório reúne apenas o material da avaliação: os cenários, as inst
 
 Em cada um dos 12 cenários, a mesma dúvida foi enviada a duas versões:
 
-- **IA especializada:** o agente desenvolvido no trabalho, com o perfil pedagógico sintético do cenário, a base de conhecimento consultada por RAG e a resposta estruturada (passos, pistas graduais, pergunta orientadora e próximo passo);
+- **IA especializada:** o agente desenvolvido no trabalho, com o perfil pedagógico sintético do cenário e a base de conhecimento consultada por RAG. A resposta é uma mensagem em formato de chat que ensina sem entregar a correção pronta: a ajuda sobe por degraus (explicar e apontar o problema; dizer em palavras o que mudar; mostrar a linha corrigida), e a correção só aparece depois de duas tentativas erradas ou quando o estudante pede para vê-la. Como cada cenário é a primeira mensagem de uma dúvida, as respostas avaliadas estão no primeiro degrau;
 - **IA genérica:** o mesmo modelo de linguagem (`gpt-4.1-mini`), recebendo só a dúvida, sem instruções do agente, sem perfil e sem RAG.
 
 Cada resposta foi gerada uma única vez. As 24 respostas estão em [`resultados/respostas.md`](resultados/respostas.md).
